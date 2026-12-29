@@ -9,6 +9,8 @@ directories:
 files:
   - out/**
   - package.json
+  # Tray and dock icons are loaded from app.getAppPath()/build/icon.png at runtime.
+  - build/icon.png
 extraResources:
   # Offline GeoIP database for peer country flags (read at runtime by maxmind).
   - from: build/geoip
